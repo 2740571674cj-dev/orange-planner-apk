@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionCode": 75,
-  "versionName": "3.30.17-gold-a-context-continuity",
-  "notes": "修复同一会话里“好了”“要多久”等追问接不上前文的问题。对话接近模型上限时自动压缩较早的上下文，原聊天记录保留。保留 Gold A 和多项提醒确认。",
+  "versionCode": 76,
+  "versionName": "3.30.18-gold-a-payment-category",
+  "notes": "修复支付通知与支付宝／微信账单导入的自动分类。优先保留明确分类和手动修改；信息不足的交易留待核对。不修改既有账目，不增加权限。",
   "packages": [
     {
       "platform": "android",
       "packageName": "dev.agentstudio.app0b35a1a11e",
-      "size": 1083487,
-      "sha256": "0c8e71683807aa8c20f1e3574d2e34e66a5ee5e3c6914d8ed9d2e18b1d706f3b",
-      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v75-0c8e7168.apk"
+      "size": 1087584,
+      "sha256": "1a81c48af9c103357d41b19c7f4ba6d720c45ab7532de29cafd73cf47c91f9eb",
+      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v76-1a81c48a.apk"
     }
   ]
 }
