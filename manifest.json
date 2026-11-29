@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionCode": 77,
-  "versionName": "3.30.19-gold-a-chat-presentation",
-  "notes": "对话区和模型选择列表完整显示模型名称。回复按内容呈现标题、重点、列表和引用；新回复的重点只扫亮一次，开启减少动态效果后不播放。保留原有聊天、附件和账单修复。",
+  "versionCode": 78,
+  "versionName": "3.30.20-gold-a-explicit-todo",
+  "notes": "修复明确的单项待办无法生成草稿。未指定日期时不安排时间，确认后才保存；原失败消息可重试。对话输入区的模型按钮仅显示完整模型名称。保留原有回复排版与支付分类修复。",
   "packages": [
     {
       "platform": "android",
       "packageName": "dev.agentstudio.app0b35a1a11e",
-      "size": 1091680,
-      "sha256": "108cd09700fb73b8e626d58346d8bb076b65b08c26b08ccc3173d6f960e1fa47",
-      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v77-108cd097.apk"
+      "size": 1091679,
+      "sha256": "2fe83327247cc8095cf43a4ad9607e6ff08f1aba92b2a4ffca463d4855067fea",
+      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v78-2fe83327.apk"
     }
   ]
 }
