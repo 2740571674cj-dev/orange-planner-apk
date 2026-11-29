@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionCode": 76,
-  "versionName": "3.30.18-gold-a-payment-category",
-  "notes": "修复支付通知与支付宝／微信账单导入的自动分类。优先保留明确分类和手动修改；信息不足的交易留待核对。不修改既有账目，不增加权限。",
+  "versionCode": 77,
+  "versionName": "3.30.19-gold-a-chat-presentation",
+  "notes": "对话区和模型选择列表完整显示模型名称。回复按内容呈现标题、重点、列表和引用；新回复的重点只扫亮一次，开启减少动态效果后不播放。保留原有聊天、附件和账单修复。",
   "packages": [
     {
       "platform": "android",
       "packageName": "dev.agentstudio.app0b35a1a11e",
-      "size": 1087584,
-      "sha256": "1a81c48af9c103357d41b19c7f4ba6d720c45ab7532de29cafd73cf47c91f9eb",
-      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v76-1a81c48a.apk"
+      "size": 1091680,
+      "sha256": "108cd09700fb73b8e626d58346d8bb076b65b08c26b08ccc3173d6f960e1fa47",
+      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v77-108cd097.apk"
     }
   ]
 }
