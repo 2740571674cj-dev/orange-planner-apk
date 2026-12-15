@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionCode": 81,
-  "versionName": "3.30.23",
-  "notes": "改进跨项目长期记忆：保存后由本机确认，临时安排、假设和他人信息不会作为个人习惯共享。",
+  "versionCode": 84,
+  "versionName": "3.30.26",
+  "notes": "总计划新增独立的「致自己」入口，正文中可用三个短横线（---）插入分隔线。页面意外中断时，可点「重新打开」返回首页。",
   "packages": [
     {
       "platform": "android",
       "packageName": "dev.agentstudio.app0b35a1a11e",
-      "size": 1132846,
-      "sha256": "70203fa3ee25757bc3ef89d01e1637cba0040ba7550da29a8d009f149b72d7ae",
-      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v81-70203fa3.apk"
+      "size": 1153560,
+      "sha256": "6b8a076fb6f43f1e908b27d095676c72d2afedff43690ff9d1733b090468a370",
+      "url": "https://raw.githubusercontent.com/2740571674cj-dev/orange-planner-apk/dayflow-releases/dayflow-v84-6b8a076f.apk"
     }
   ]
 }
